@@ -5,7 +5,8 @@
 [![MediaPipe](https://img.shields.io/badge/MediaPipe-Hands-orange)](https://mediapipe.dev)
 
 ## Overview
-A real-time hand-tracking Fruit Ninja clone built with Python, OpenCV, and MediaPipe. Slice fruits with your finger — avoid the bombs!
+A real-time hand-tracking Fruit Ninja clone built with Python, OpenCV, and MediaPipe. Slice fruits with your finger — avoid the bombs! <br>
+Dont forget to star the repo!
 
 ## ✨ Features
 - 🖐️ **Hand Tracking** — Index finger tip detection via MediaPipe
