@@ -7,7 +7,7 @@ from pathlib import Path
 # Add parent directory to path so we can import modules
 sys.path.insert(0, str(Path(__file__).parent.parent))
 
-from renderer import AssetLoader, slice_fruit_image, overlay_image
+from desktop.renderer import AssetLoader, slice_fruit_image, overlay_image
 import cv2
 import numpy as np
 
