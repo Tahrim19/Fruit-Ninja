@@ -72,6 +72,15 @@ class Fruit:
             self.y += self.vy
             self.vy += self.GRAVITY
             
+            # BOUNCE off left/right walls
+            if self.x - self.size//2 < 0:  # Hit left edge
+                self.x = self.size//2  # Keep inside
+                self.vx = abs(self.vx)  # Bounce right (positive)
+            
+            elif self.x + self.size//2 > self.screen_w:  # Hit right edge
+                self.x = self.screen_w - self.size//2  # Keep inside
+                self.vx = -abs(self.vx)  # Bounce left (negative)
+            
             if self.y > self.screen_h + 200:
                 self.active = False
                 if not self.sliced and not self.is_bomb:
@@ -97,7 +106,8 @@ class Fruit:
                 self.right_pos[1] > self.screen_h + 200):
                 self.active = False
     
-
+    
+      
     def slice(self):
         """CV slicing into two halves"""
         if self.sliced:
